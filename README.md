@@ -19,7 +19,7 @@ Open for work : Freelance, Long-term or short-term Contracts.
 <br>
 C, C++, C#, HTML, CSS, Javascript, Python, Lua, Three.Js
 <br>
-2 year of experience in IT.
+3 year of experience in IT.
 <h></h>
 
 -Game Dev
