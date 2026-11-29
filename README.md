@@ -19,14 +19,14 @@ Open for work : Freelance, Long-term or short-term Contracts.
 <br>
 C, C++, C#, HTML, CSS, Javascript, Python, Lua, Three.Js
 <br>
-3 year of experience in IT.
+2 year of experience in IT.
 <h></h>
 
 -Game Dev
 <br>
 3D Generalist, Unreal Dev , Unity Dev
 <br>
-2 years of experience in the Games Industry.
+3 years of experience in the Games Industry.
 
 https://www.artstation.com/charchar96
 
