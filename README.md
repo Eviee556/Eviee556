@@ -3,7 +3,6 @@
 <h1> About Me
 </h1>
 
-<h2>About Me</h2>
 <p>
 My name is Charlize Pauli. I'm a Computer Science Graduate from the University of Veiga de Almeida (UVA),
 I focus in Software and Game Development.
