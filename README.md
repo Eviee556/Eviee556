@@ -64,6 +64,9 @@ https://www.artstation.com/charchar96
         Lua
     </td>
 </table></tr>
+##Software Developer
+<br>
+
 
 ## Projects Developed
 <table align="center">
@@ -89,6 +92,28 @@ https://www.artstation.com/charchar96
       <img src="images/Study_Companion.jpg" width="120" height="69"><br>
       <!--[a link]( )-->
       Study Companion 1.0.1
+    </td>
+    <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="120"><br>
+      (GifChat [World Of Warcraft Addon)
+    </td>
+         </td>
+    <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="120"><br>
+      (N8n Automation System)
+    </td>
+       </td>
+    <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="120"><br>
+      (Unity Plugin)
+    </td>
+ <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="120"><br>
+      (Unreal Engine Plugin)
+    </td>
+   <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="120"><br>
+      (Blender Addons)
     </td>
 </table></tr>
 
