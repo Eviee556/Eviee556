@@ -90,6 +90,7 @@ https://www.artstation.com/charchar96
       <!--[a link]( )-->
       Study Companion 1.0.1
     </td>
+    <br>
     <td align="center">
       <img src="images/(Photo Name).png" width="120" height="120"><br>
       (GifChat [World Of Warcraft Addon)
