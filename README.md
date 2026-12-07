@@ -89,30 +89,30 @@ https://www.artstation.com/charchar96
       <img src="images/Study_Companion.jpg" width="120" height="69"><br>
       <!--[a link]( )-->
       Study Companion 1.0.1
+    </td></tr>
+  <tr>
+    <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="69"><br>
+      GifChat (World of Warcraft Addon)
     </td>
     <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="120"><br>
-      (GifChat [World Of Warcraft Addon)
+      <img src="images/(Photo Name).png" width="120" height="69"><br>
+      n8n Automation System
     </td>
-         </td>
     <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="120"><br>
-      (N8n Automation System)
+      <img src="images/(Photo Name).png" width="120" height="69"><br>
+      Unity Plugin
     </td>
-       </td>
     <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="120"><br>
-      (Unity Plugin)
+      <img src="images/(Photo Name).png" width="120" height="69"><br>
+      Unreal Engine Plugin
     </td>
- <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="120"><br>
-      (Unreal Engine Plugin)
+    <td align="center">
+      <img src="images/(Photo Name).png" width="120" height="69"><br>
+      Blender Addons
     </td>
-   <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="120"><br>
-      (Blender Addons)
-    </td>
-</table></tr>
+  </tr>
+</table>
 
 If you like my work please consider supporting me so I can continue to make amazing softwares 👾
 [a link](https://ko-fi.com/eviee556)
