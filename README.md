@@ -1,20 +1,18 @@
 
 
-<h1>Hi, I’m Charlize! 
+<h1> About Me
 </h1>
 
 <h2>About Me</h2>
 <p>
 My name is Charlize Pauli. I'm a Computer Science Graduate from the University of Veiga de Almeida (UVA),
-I focus in Software Development, Web Development and Game Development.
+I focus in Software and Game Development.
 Open for work : Freelance, Long-term or short-term Contracts.
 
 
   
 [Open for Work]
 <br>
-[Open for Commissions]
-
 -Programming
 <br>
 C, C++, C#, HTML, CSS, Javascript, Python, Lua, Three.Js
