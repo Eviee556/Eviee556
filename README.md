@@ -96,8 +96,8 @@ https://www.artstation.com/charchar96
       GifChat (World of Warcraft Addon)
     </td>
     <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="69"><br>
-      n8n Automation System
+      <a href="https://github.com/Eviee556/n8n-Booking-Automation"><img src="images/n8n-Automation.jpg" width="120" height="69"><br>
+      n8n Automation System</a>
     </td>
     <td align="center">
       <img src="images/(Photo Name).png" width="120" height="69"><br>
