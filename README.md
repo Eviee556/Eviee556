@@ -96,13 +96,13 @@ If you like my work please consider supporting me so I can continue to make amaz
 [a link](https://ko-fi.com/eviee556)
   
 ## Indie Game Dev
-2+ years Experience in Games Industry.
+3+ years Experience in Games Industry.
 
 I have worked in the following games : 
 <br>
-"Libertas" Ad Astra
+"Medieval Fantasy [WIP] "Kittakin Studio"
 <br>
-https://adastrastudios.com.br/libertas
+"South America At War [WIP] "Kittakin Studio"
 <br>
 "Aetherlands" Splix Studio
 
