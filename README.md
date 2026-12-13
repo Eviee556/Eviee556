@@ -85,7 +85,7 @@ https://www.artstation.com/charchar96
     </td></tr>
   <tr>
     <td align="center">
-      <img src="images/(Photo Name).png" width="120" height="69"><br>
+      <a href= "https://github.com/Eviee556/GifChat"><img src="images/(Photo Name).png" width="120" height="69"><br>
       GifChat (World of Warcraft Addon)
     </td>
     <td align="center">
