@@ -79,6 +79,7 @@ https://www.artstation.com/charchar96
     <td align="center">
       <a href="https://github.com/Kittakin-Studios/LSD_Engine"><img src="images/LSD_Engine.jpg" width="120" height="69"><br>
       LSD_Engine</a>
+    </td>
     <td align="center">
         <a href="https://github.com/Eviee556/Study-Companion" > <img src="images/Study_Companion.jpg" width="120" height="69"><br>
       Study Companion 2.0.2
