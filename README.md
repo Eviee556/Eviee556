@@ -83,7 +83,7 @@ https://www.artstation.com/charchar96
         <a href="https://github.com/Eviee556/Study-Companion" > <img src="images/Study_Companion.jpg" width="120" height="69"><br>
       Study Companion 2.0.2
     </td></tr>
-  <tr>
+    <tr>
     <td align="center">
       <a href= "https://github.com/Eviee556/GifChat"><img src="images/tiles/{4FFE4FB8-6F2B-47B3-8B9C-F392C8F83A5A}.png" width="120" height="69"><br>
       GifChat (World of Warcraft Addon)
